@@ -8,7 +8,7 @@ Your AI audits the whole project, fixes what can be fixed, then gives you a clea
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757)](#claude-code)
 [![Cursor · Copilot · Codex](https://img.shields.io/badge/Cursor%20%C2%B7%20Copilot%20%C2%B7%20Codex-compatible-555)](#any-ai)
-[![95 checks](https://img.shields.io/badge/checks-95-2ea44f)](skills/blindage/CHECKLIST.md)
+[![100 checks](https://img.shields.io/badge/checks-100-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **English** · [French version](https://github.com/max656128-star/blindage-fr)
@@ -24,7 +24,7 @@ You built your site with an AI. It works. But:
 - your Google Analytics may start before the cookie banner;
 - and your passwords may be hashed with a plain SHA-256.
 
-**Blindage** gives your AI (Claude Code, Cursor, Copilot, Codex…) a complete method: **95 checks** in 8 modules, concrete fixes, proven example code and a report template. Security, payments, GDPR, but also **design, animations and copy**: your site becomes solid **and** beautiful. One command, it does the rest.
+**Blindage** gives your AI (Claude Code, Cursor, Copilot, Codex…) a complete method: **100 checks** in 8 modules, concrete fixes, proven example code and a report template. Security, payments, GDPR, but also **design, animations and copy**: your site becomes solid **and** beautiful. One command, it does the rest.
 
 ## ⚡ Getting started
 
@@ -71,7 +71,7 @@ To make your tool remember it (Cursor rule, Copilot `/blindage` prompt, `AGENTS.
 
 | Module | Points | Examples |
 |---|---|---|
-| [**1. Application security**](skills/blindage/modules/01-security.md) | 25 | secrets in the code and in the **git history** (then revocation), real authentication, hashed passwords, **limited password attempts**, **account and session expiry**, XSS, CSRF, SQL injection, admin routes, rate limiting, CORS, headers, session cookies, reset links, file uploads, debug mode, vulnerable dependencies, exposed files, suspicious activity log |
+| [**1. Application security**](skills/blindage/modules/01-security.md) | 30 | secrets in the code and in the **git history** (then revocation), real authentication, hashed passwords, **limited password attempts**, **account and session expiry**, XSS, CSRF, SQL injection, admin routes, rate limiting, CORS, headers, session cookies, reset links, file uploads, debug mode, vulnerable dependencies, exposed files, suspicious activity log, **absurd values**, **promo codes**, **prompt injection (AI)**, **exposed database**, **14-test simulated attack** |
 | [**2. Stripe payments**](skills/blindage/modules/02-stripe.md) | 6 | payment verified server-side, signed and de-duplicated webhooks, idempotency, synced subscriptions, Radar, anti card testing |
 | [**3. Cloudflare**](skills/blindage/modules/03-cloudflare.md) | 10 | `_headers`, headers in the Worker, HTTPS, rate limiting, `wrangler secret`, `.assetsignore`, `run_worker_first`, TLS, WAF / Bot Fight Mode, observability |
 | [**4. GDPR / France-EU**](skills/blindage/modules/04-gdpr.md) | 10 | real cookie consent, retention periods, right to erasure, privacy, terms of use/sale, cookies, refunds, legal notice, accessibility |
@@ -166,7 +166,7 @@ At the end, you get `BLINDAGE-REPORT.md` ([template](skills/blindage/templates/a
 ```
 skills/blindage/
 ├── SKILL.md                 ← the all-in-one prompt (entry point)
-├── CHECKLIST.md             ← 95 checks to tick
+├── CHECKLIST.md             ← 100 checks to tick
 ├── modules/                 ← one file per topic (01 to 09)
 ├── templates/
 │   ├── audit-report.md      ← template of the final report

@@ -1,6 +1,6 @@
 {
   "name": "blindage",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Audits, fixes and documents a site in one pass: security, Stripe, Cloudflare, GDPR, UX, design, animations, copy. Final report included.",
   "license": "MIT",
   "keywords": ["security", "audit", "rgpd", "gdpr", "stripe", "cloudflare", "ux", "accessibility", "securite"]

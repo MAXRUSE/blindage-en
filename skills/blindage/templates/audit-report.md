@@ -51,6 +51,12 @@ What I can't do for you. One action per line.
 | # | Issue | Where | What was done |
 |---|---|---|---|
 
+## Simulated attack
+
+| # | Test | Result |
+|---|---|---|
+| 1 | [e.g. Open /admin without being admin] | [blocked / vulnerability fixed] |
+
 ## Recommendations
 
 - [e.g. Payments: switch to Stripe Checkout, the card would no longer go through your site.]

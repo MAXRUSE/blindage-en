@@ -93,7 +93,8 @@ Severities:
 
 1. Re-run build, tests, linter. Note the exact results.
 2. Do a quick secrets search in the code again (patterns from module 01) to confirm none are left.
-3. Tick `CHECKLIST.md` mentally: every applicable line must be "OK", "Fixed", "For you to do" or "Not applicable".
+3. Run the **simulated attack** (module 01 §28) on the local or test environment, and note the result of each test in the report.
+4. Tick `CHECKLIST.md` mentally: every applicable line must be "OK", "Fixed", "For you to do" or "Not applicable".
 
 ### Step 4 — Report
 

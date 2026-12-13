@@ -3,14 +3,14 @@
   "owner": { "name": "Blindage" },
   "metadata": {
     "description": "Blindage: secure and harden your site in one command.",
-    "version": "1.3.0"
+    "version": "1.4.0"
   },
   "plugins": [
     {
       "name": "blindage",
       "source": "./",
       "description": "Audits, fixes and documents a site in one pass: security, Stripe, Cloudflare, GDPR, UX, design, animations, copy. Final report included.",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "category": "security"
     }
   ]

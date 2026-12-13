@@ -29,6 +29,11 @@ Every applicable line must end as **OK**, **Fixed**, **For you to do** or **Not 
 - [ ] Suspicious activity logged, without sensitive data
 - [ ] No sensitive file served publicly
 - [ ] Vulnerable dependencies fixed, unused packages removed
+- [ ] Absurd values refused (negative quantity, price, amounts), total recomputed by the server
+- [ ] Promo codes checked server-side, limited and not stackable
+- [ ] Prompt injection blocked (if the site uses an AI)
+- [ ] Database and storage unreachable without login
+- [ ] Simulated attack (14 tests): everything is blocked
 
 ## 2. Stripe payments — `modules/02-stripe.md`
 
