@@ -11,7 +11,7 @@ Your AI audits the whole project, fixes what can be fixed, then gives you a clea
 [![95 checks](https://img.shields.io/badge/checks-95-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**English** · [French version](https://github.com/max656128-star/blindage)
+**English** · [French version](https://github.com/max656128-star/blindage-fr)
 
 </div>
 
