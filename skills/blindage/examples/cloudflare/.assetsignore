@@ -1,0 +1,25 @@
+# Blindage — to place at the root of the assets folder (e.g. public/.assetsignore).
+# .gitignore syntax. Everything listed here is NEVER published online.
+
+# Secrets
+.env
+.env.*
+.dev.vars
+*.pem
+*.key
+
+# Tooling and dependencies
+.git/
+node_modules/
+*.log
+
+# Data and backups
+*.sql
+*.sqlite
+*.db
+*.bak
+*.zip
+*.tar.gz
+
+# Cloudflare-specific files
+_worker.js

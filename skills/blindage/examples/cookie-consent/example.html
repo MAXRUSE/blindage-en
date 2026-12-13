@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example — Blindage cookie banner</title>
+  <link rel="stylesheet" href="consent.css">
+  <script src="consent.js" defer></script>
+
+  <!-- Measurement script BLOCKED until the "analytics" category is accepted:
+       type="text/plain" + data-consent. The banner re-enables it after consent. -->
+  <script type="text/plain" data-consent="analytics">
+    console.log('Audience measurement loaded after consent');
+  </script>
+  <!-- External script: same principle, keep the src attribute.
+  <script type="text/plain" data-consent="analytics" src="https://measurement-tool.example/script.js" async></script>
+  -->
+</head>
+<body>
+  <main id="content">
+    <h1>Example page</h1>
+  </main>
+  <footer>
+    <a href="#" data-cookie-settings>Manage cookies</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* Blindage — cookie banner styles. Adapt the colors to your site (AA contrast minimum). */
+#cc-box {
+  position: fixed; left: 1rem; right: 1rem; bottom: 1rem; z-index: 1000;
+  max-width: 32rem; margin-inline: auto; padding: 1rem 1.25rem;
+  background: #fff; color: #1a1a1a; border: 1px solid #d0d0d0; border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, .15); font: 15px/1.5 system-ui, sans-serif;
+}
+#cc-box a { color: inherit; }
+.cc-title { font-weight: 700; margin: 0 0 .25rem; }
+.cc-x { position: absolute; top: .5rem; right: .75rem; background: none; border: 0; font-size: 1.4rem; cursor: pointer; color: inherit; }
+.cc-row { display: block; margin: .35rem 0; }
+.cc-actions { display: flex; gap: .5rem; margin-top: .75rem; }
+/* The two main buttons have exactly the same visual weight: rejecting is as easy as accepting. */
+.cc-btn { flex: 1; padding: .6rem .9rem; border-radius: 8px; border: 1px solid #1a1a1a; background: #1a1a1a; color: #fff; font: inherit; cursor: pointer; }
+.cc-btn:focus-visible, .cc-x:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
+@media (prefers-color-scheme: dark) {
+  #cc-box { background: #1e1e1e; color: #f2f2f2; border-color: #444; }
+  .cc-btn { background: #f2f2f2; color: #1a1a1a; border-color: #f2f2f2; }
+}

@@ -1,0 +1,34 @@
+{
+  // Blindage — example configuration. No secret value here: this file is committed.
+  "name": "my-site",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+
+  // Setting 7: /api/* always goes through the Worker, never through a static file.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Setting 4: rate limits per IP (period = 10 or 60 seconds).
+  "ratelimits": [
+    { "name": "AUTH_LIMITER", "namespace_id": "1001", "simple": { "limit": 10, "period": 60 } },
+    { "name": "PAYMENT_LIMITER", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } }
+  ],
+
+  // D1 database for the Stripe example (created with `npx wrangler d1 create my-site-db`).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "my-site-db", "database_id": "REPLACE-WITH-THE-ID-SHOWN-BY-WRANGLER" }
+  ],
+
+  // Setting 10: logs viewable in the dashboard.
+  "observability": { "enabled": true },
+
+  // Setting 5: only NON-secret values. Secrets go through `npx wrangler secret put NAME`.
+  "vars": {
+    "PUBLIC_ORIGIN": "https://example.com",
+    "STRIPE_PRICE_MONTHLY": "price_REPLACE_ME",
+    "STRIPE_PRICE_LIFETIME": "price_REPLACE_ME"
+  }
+}

@@ -1,0 +1,12 @@
+---
+description: Full site audit and fix (security, Stripe, Cloudflare, GDPR, UX) with a final report. Use when asked to secure, audit, harden or make the project compliant.
+alwaysApply: false
+---
+
+When the user asks for an audit, to secure, "harden" or make this project compliant:
+
+1. Read `.blindage/SKILL.md` in full.
+2. Apply its process, step by step, reading each module in `.blindage/modules/` when you get to it.
+3. Finish with `BLINDAGE-REPORT.md` at the root, from `.blindage/templates/audit-report.md`.
+
+Never display a secret. Ask before any irreversible action (git history, deletion, deployment).
