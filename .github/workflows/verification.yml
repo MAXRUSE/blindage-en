@@ -1,0 +1,42 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: '17 5 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  verification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Scan the whole history for secrets
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/gitleaks.tgz" https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  $RUNNER_TEMP/gitleaks.tgz" | sha256sum -c
+          tar -xzf "$RUNNER_TEMP/gitleaks.tgz" -C "$RUNNER_TEMP" gitleaks
+          "$RUNNER_TEMP/gitleaks" git --redact --no-banner .
+
+      - name: Check file syntax
+        shell: pwsh
+        run: |
+          $ko = 0
+          foreach ($f in git ls-files) {
+            switch -Wildcard ($f) {
+              '*.json' { try { Get-Content -Raw $f | ConvertFrom-Json -AsHashtable | Out-Null } catch { Write-Host "::error file=$f::JSON"; $ko++ } }
+              '*.ps1'  { $e = $null; [void][Management.Automation.Language.Parser]::ParseFile((Resolve-Path $f), [ref]$null, [ref]$e); if ($e) { Write-Host "::error file=$f::$($e[0])"; $ko++ } }
+              '*.sh'   { bash -n $f; if ($LASTEXITCODE) { $ko++ } }
+              '*.py'   { python3 -m py_compile $f; if ($LASTEXITCODE) { $ko++ } }
+              '*.js'   { Get-Content -Raw $f | node --input-type=module --check -; if ($LASTEXITCODE) { $ko++ } }
+            }
+          }
+          exit $ko
