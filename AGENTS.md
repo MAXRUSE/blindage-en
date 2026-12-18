@@ -9,7 +9,7 @@ This repository is **Blindage**: a kit of instructions (Markdown) and code examp
 - `skills/blindage/` — the full kit (this is the folder copied to users): `SKILL.md`, `CHECKLIST.md`, `modules/`, `templates/`, `examples/`, `integrations/`.
 - `.claude-plugin/` — Claude Code plugin and marketplace manifests.
 - `README.md` — documentation.
-- French version: the `blindage-fr` repository (https://github.com/max656128-star/blindage-fr). Both repositories must stay identical, point by point: every change here must be carried over there, translated.
+- French version: the `blindage-fr` repository (https://github.com/MAXRUSE/blindage-fr). Both repositories must stay identical, point by point: every change here must be carried over there, translated.
 
 ## Rules
 

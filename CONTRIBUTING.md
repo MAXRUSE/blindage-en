@@ -18,7 +18,7 @@ Thank you! Blindage is only useful if it is **accurate**. A wrong or invented ch
 | improve the report | `skills/blindage/templates/audit-report.md` |
 | add a code example | `skills/blindage/examples/` (no dependencies if possible, with a README) |
 | add an integration (other AI) | `skills/blindage/integrations/` |
-| the French version | the [blindage-fr](https://github.com/max656128-star/blindage-fr) repository: every change must be made in both repositories |
+| the French version | the [blindage-fr](https://github.com/MAXRUSE/blindage-fr) repository: every change must be made in both repositories |
 
 If you change the number of checks, update the README counters (badge and table).
 

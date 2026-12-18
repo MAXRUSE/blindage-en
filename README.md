@@ -11,7 +11,7 @@ Your AI audits the whole project, fixes what can be fixed, then gives you a clea
 [![100 checks](https://img.shields.io/badge/checks-100-2ea44f)](skills/blindage/CHECKLIST.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**English** · [French version](https://github.com/max656128-star/blindage-fr)
+**English** · [French version](https://github.com/MAXRUSE/blindage-fr)
 
 </div>
 
@@ -33,7 +33,7 @@ You built your site with an AI. It works. But:
 In Claude Code, type these two commands:
 
 ```
-/plugin marketplace add max656128-star/blindage-en
+/plugin marketplace add MAXRUSE/blindage-en
 /plugin install blindage@blindage-en
 ```
 
@@ -43,7 +43,7 @@ Then simply say: **"Harden my site"** (or type `/blindage:blindage`).
 <summary>Without the plugin: manual install of the skill</summary>
 
 ```bash
-git clone --depth 1 https://github.com/max656128-star/blindage-en.git
+git clone --depth 1 https://github.com/MAXRUSE/blindage-en.git
 cp -r blindage-en/skills/blindage ~/.claude/skills/
 ```
 
@@ -57,13 +57,13 @@ Then, in Claude Code: `/blindage`.
 For Cursor, GitHub Copilot, Codex, Windsurf, Gemini CLI…: open your project, switch your AI to **agent mode**, and paste **this one prompt**:
 
 ```text
-Run `npx --yes degit max656128-star/blindage-en/skills/blindage .blindage` at the project root,
+Run `npx --yes degit MAXRUSE/blindage-en/skills/blindage .blindage` at the project root,
 then read `.blindage/SKILL.md` and apply it in full to this project.
 At the end, give me the BLINDAGE-REPORT.md report.
 ```
 
 No Node.js? Replace the first line with:
-`git clone --depth 1 https://github.com/max656128-star/blindage-en.git .blindage-src` then copy `.blindage-src/skills/blindage` to `.blindage`.
+`git clone --depth 1 https://github.com/MAXRUSE/blindage-en.git .blindage-src` then copy `.blindage-src/skills/blindage` to `.blindage`.
 
 To make your tool remember it (Cursor rule, Copilot `/blindage` prompt, `AGENTS.md`): see [`skills/blindage/integrations/`](skills/blindage/integrations/).
 
@@ -190,10 +190,10 @@ You can also use a single module: "Apply only the Stripe module of Blindage".
 
 Has your site been through Blindage? Add this badge to your README:
 
-[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/max656128-star/blindage-en)
+[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/MAXRUSE/blindage-en)
 
 ```markdown
-[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/max656128-star/blindage-en)
+[![Hardened with Blindage](https://img.shields.io/badge/hardened%20with-Blindage-2ea44f)](https://github.com/MAXRUSE/blindage-en)
 ```
 
 ## ❓ Frequently asked questions
